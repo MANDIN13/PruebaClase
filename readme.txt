@@ -1,1 +1,3 @@
-este es mi primer archivo readme
+
+Este es mi primer archivo readme.
+Agrego información adicional sobre el proyecto.
